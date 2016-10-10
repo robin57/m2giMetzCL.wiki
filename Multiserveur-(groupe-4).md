@@ -2,7 +2,7 @@
 
 ## Cahier des charges 
 
-Liste des serveurs :
+### Liste des serveurs :
     <br/>->**Serveur d'authentification 
     <br/>->****Serveur de communication** 
     <br/>->**Serveur de fichier** 
