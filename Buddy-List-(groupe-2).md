@@ -11,7 +11,8 @@ ex: #draw[line;10,10;30,40] - dessine une ligne avec pour coordonnées de début
 ## API
 ![](http://img15.hostingpics.net/pics/382864Capture.png)
 
-MessagHandlerManager : Gère la liaison entre une commande est la fonction associée.
+
+**MessagHandlerManager** : Gère la liaison entre une commande est la fonction associée.
 
 `MessageHandlerManager()`
 
@@ -25,7 +26,8 @@ Enregistre un gestionnaire.
 Dispatch le message au gestionnaire traitant la commande.
 
 
-MessageHandler :  Représente un gestionnaire de commande(s)
+
+**MessageHandler** :  Représente un gestionnaire de commande(s)
 
 `MessageHandler`
 
