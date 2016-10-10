@@ -9,12 +9,12 @@
 
 **L'application utilisera trois serveurs différents pour des raisons de simplicités ainsi que de sécurités.**
 
-Le **serveur d'identification** est le serveur qui permet à un utilisateur de se connecter. L'identification se fera de manière sécurisé.
+Le **serveur d'identification** est le serveur qui permet à un utilisateur de se connecter. L'identification se fera de manière sécurisée.
 <br/>Une option "d'oublie du mot de passe" sera disponible afin qu'un utilisateur puisse récupérer son mot de passe en cas d'oublie.<br/><br/>
 
-Le **serveur de communication** s'occupe de tout les échanges entre les utilisateurs.
-<br/>Les communications pourront être éventuellement sauvegarder pendant une période définit au préalable par l'utilisateur.
-<br/>Les communications pourront être censuré si le texte contient des injures. Cela sera une option qui pourra être activé ou désactivé par l'utilisateur.<br/><br/>
+Le **serveur de communication** s'occupe de tous les échanges entre les utilisateurs.
+<br/>Les communications pourront être éventuellement sauvegardées pendant une période définie au préalable par l'utilisateur.
+<br/>Les communications pourront être censurées si le texte contient des injures. Cela sera une option qui pourra être activée ou désactivée par l'utilisateur.<br/><br/>
 
 Le **serveur de fichier** sera utilisé lorsque deux utilisateurs voudront s'échanger un fichier.
 <br/>Il ne sera possible d'envoyer qu'un fichier à la fois et la taille de ce fichier sera limité.
