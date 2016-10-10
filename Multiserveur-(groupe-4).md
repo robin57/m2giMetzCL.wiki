@@ -3,8 +3,8 @@
 ## Cahier des charges 
 
 Liste des serveurs :
-    <br/>->**Serveur d'authentification **
-    <br/>->****Serveur de communication** **
+    <br/>->**Serveur d'authentification 
+    <br/>->****Serveur de communication** 
     <br/>->**Serveur de fichier** 
 
 **L'application utilisera trois serveurs différents pour des raisons de simplicités ainsi que de sécurités.**
