@@ -1,6 +1,6 @@
-Multilingue 
+**# Multilingue **
 
-Cahier des charges
+## **Cahier des charges**
 
 Langues : français, anglais, allemand, portugais, arabe, espagnol.
 
