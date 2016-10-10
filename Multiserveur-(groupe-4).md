@@ -8,6 +8,6 @@ Cahier des charges
     <br/>->serveur fichier : stockage, fichier envoyé, BDD, buddy list
 
 Pour pouvoir commencer le multiserveur, il faut une base de données(BDD), un cryptage effectif des données, des fonctionnalités d'authentification (login/password), des fonctionnalités de communication afin d'y implementer la sauvegarde des messages...
-<br/>
+<br/><br/>
 (Et un cryptage des fichiers ?,  une securité lors de l'envoi ?)
 
