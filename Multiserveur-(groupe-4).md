@@ -7,7 +7,7 @@
     ->  Serveur de communication
     ->  Serveur de fichier
 
-**L'application utilisera trois serveurs différents pour des raisons de simplicités ainsi que de sécurités.**
+**L'application utilisera trois serveurs différents pour des raisons de simplicités ainsi que de sécurités.**<br/><br/>
 
 Le **serveur d'identification** est le serveur qui permet à un utilisateur de se connecter. L'identification se fera de manière sécurisée.
 <br/>Une option "d'oublie du mot de passe" sera disponible afin qu'un utilisateur puisse récupérer son mot de passe en cas d'oublie.<br/><br/>
