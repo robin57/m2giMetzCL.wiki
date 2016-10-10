@@ -1,6 +1,6 @@
-``Multiserveur (groupe 4)
+# Multiserveur (groupe 4)
 
-Cahier des charges 
+## Cahier des charges 
 
 3 serveurs 
     <br/>->serveur d'authentification : lien cryptage, BDD, Firewall
