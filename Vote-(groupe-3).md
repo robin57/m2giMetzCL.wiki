@@ -24,4 +24,4 @@ Oui elle est identique, juste le traitement des réponses diffère.
 Décision: Choix de l'option 3.
 
 ### Problème 6: Le système de vote est'il fiable ?
-Oui nous utilisons un algorithme mondialement reconnu.  
+Oui nous utilisons un algorithme mondialement reconnu, le système de hare.  
