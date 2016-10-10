@@ -10,7 +10,7 @@ Groupe 1 :
 Groupe 2 :
 -Damien (DamienPro)
 -Morgan (mnaud)
--Nicolas (Nico P / rilent)
+-Nicolas (Nico P)
 
 Groupe 3:
 -Florent (svaltos)
