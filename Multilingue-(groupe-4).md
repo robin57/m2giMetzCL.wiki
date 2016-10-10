@@ -1,4 +1,4 @@
-# # # # # **# Multilingue **
+# Multi-langue
 
 ## **Cahier des charges**
 
