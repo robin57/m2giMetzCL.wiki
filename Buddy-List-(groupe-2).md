@@ -19,7 +19,7 @@ Constructeur
 
 `void registerHandler(MessageHandler handler)`
 
-Enregistre un handler.
+Enregistre un gestionnaire.
 
 `void handle(String str, ConnectionToClient client)`
 Dispatch le message au gestionnaire traitant la commande.
