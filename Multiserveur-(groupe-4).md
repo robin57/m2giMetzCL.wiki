@@ -4,8 +4,8 @@
 
 ### Liste des serveurs :
     ->  Serveur d'authentification 
-    ->  Serveur de communication** 
-    ->  Serveur de fichier** 
+    ->  Serveur de communication
+    ->  Serveur de fichier
 
 **L'application utilisera trois serveurs différents pour des raisons de simplicités ainsi que de sécurités.**
 
