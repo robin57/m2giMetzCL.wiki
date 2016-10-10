@@ -1,20 +1,24 @@
+Chefs :
+-Walid
+-Robin (robin57)
+
 Groupe 1 :
--Amélie 
--Dylan 
--Raphaël
+-Amélie (amelie05)
+-Dylan (dylanda)
+-Raphaël (raph312)
 
 Groupe 2 :
--Damien
--Morgan
--Nicolas
+-Damien (DamienPro)
+-Morgan (mnaud)
+-Nicolas (Nico P / rilent)
 
 Groupe 3:
--Florent
--Florian
--Paul
+-Florent (svaltos)
+-Florian (schuma57)
+-Paul (MarottePaul)
 
 Groupe 4:
--Amine
--Pierre
--Pierrick
+-Amine (lenastshaleb)
+-Pierre (pierre-F)
+-Pierrick (Leclouerec)
 
