@@ -6,7 +6,7 @@ ex: #who_block_me
 
 Le passage d'arguments:
 
-ex: #draw line 10 10 30 40 "chaine de caractère" // dessine une ligne avec pour coordonnées de début 10,10 et de fin 30,40.
+ex: #test 10 20 30 40 "chaine de caractère"
 
 ## API
 ![](http://img15.hostingpics.net/pics/382864Capture.png)
