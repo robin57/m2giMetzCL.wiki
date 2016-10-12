@@ -4,9 +4,9 @@ Une commande commence par un '#' suivi du nom.
 
 ex: #who_block_me
 
-Le passage d'arguments à une fonction se fait entre '[' et ']', chaque paramètres est séparé par un ';'.
+Le passage d'arguments:
 
-ex: #draw[line;10,10;30,40] - dessine une ligne avec pour coordonnées de début 10,10 et de fin 30,40.
+ex: #draw line 10 10 30 40 "chaine de caractère" // dessine une ligne avec pour coordonnées de début 10,10 et de fin 30,40.
 
 ## API
 ![](http://img15.hostingpics.net/pics/382864Capture.png)
