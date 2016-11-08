@@ -1,7 +1,16 @@
 # Crypto
 
+### Que pouvons-nous attendre de l'application en terme de sécurité ?
+La sécurité est au coeur de l'application.
+
+Nous garantissons la confidentialité
+* lors de la connexion
+* lors du stockage du mot de passe
+* lors d'envoi des messages
+
 ### L'échange de messages se fait-il en toute sécurité ?
 Les messages sont cryptés avant leur envoi avec l'algorithme AES 256.
 
 
-Utilisation de l' API JCE (Java).
+### Comment est intégré la sécurité dans le projet ?
+On utilise l'API JCE (Java).
