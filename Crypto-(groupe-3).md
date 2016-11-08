@@ -6,7 +6,8 @@ La sécurité est au coeur de l'application.
 Nous garantissons la confidentialité
 * lors de la connexion
 * lors du stockage du mot de passe
-* lors d'envoi des messages
+* lors de l'envoi des messages
+
 
 ### L'échange de messages se fait-il en toute sécurité ?
 Les messages sont cryptés avant leur envoi avec l'algorithme AES 256.
