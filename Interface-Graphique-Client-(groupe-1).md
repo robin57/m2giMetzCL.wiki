@@ -20,3 +20,8 @@ Fenêtre de dessin avec choix des couleurs, choix d'une taille de trait, possibi
 ## Système de vote
 
 Voir avec le groupe concerné pour les différents affichages souhaités
+
+***
+## Buddy list
+
+Voir avec le groupe concerné pour les différents affichages souhaités
