@@ -15,3 +15,6 @@ Les messages sont cryptés avant leur envoi avec l'algorithme AES 256.
 
 ### Comment est intégré la sécurité dans le projet ?
 On utilise l'API JCE (Java).
+
+Diagramme de classe :
+![](http://image.noelshack.com/fichiers/2016/47/1479801902-cryptodiaclass.png)
