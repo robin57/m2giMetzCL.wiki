@@ -7,3 +7,5 @@ J'ai pas fusionné les branches car je voulais vos avis avant.
 Donc voilà, qu'en pensez-vous ?
 
 Perso je vois pas en quoi se serait plus simple sur Maven, mais si les autres pensent comme toi, ok. Faut juste les avis des autres ...
+
+Je suis Ok pour maven. Raph
