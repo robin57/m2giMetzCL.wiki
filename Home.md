@@ -9,3 +9,6 @@ Donc voilà, qu'en pensez-vous ?
 Perso je vois pas en quoi se serait plus simple sur Maven, mais si les autres pensent comme toi, ok. Faut juste les avis des autres ...
 
 Je suis Ok pour maven. Raph
+
+
+Salut à tous un début d'interface graphique est en ligne. C'est un projet android studio pour ceux qui veulent l'importer
