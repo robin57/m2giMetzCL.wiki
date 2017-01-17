@@ -28,3 +28,6 @@ Voir avec le groupe concerné pour les différents affichages souhaités
 
 ***
 ## Maquettes
+
+Les maquettes sont visibles à l'adresse suivante :
+[voir les maquettes](https://wireframepro.mockflow.com/view/glMaquettes)
