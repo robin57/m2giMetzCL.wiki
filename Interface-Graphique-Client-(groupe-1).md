@@ -28,4 +28,3 @@ Voir avec le groupe concerné pour les différents affichages souhaités
 
 ***
 ## Maquettes
-/Users/Raph/Library/Mobile Documents/com~apple~CloudDocs/M2_GI/GL/Connection_+_Opened_Menu_+_Messages.png
