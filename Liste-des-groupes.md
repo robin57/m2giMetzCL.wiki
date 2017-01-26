@@ -1,5 +1,4 @@
 **Chefs :**<br/>
--Walid<br/>
 -Robin (robin57)<br/>
 
 **Groupe 1 :**<br/>
