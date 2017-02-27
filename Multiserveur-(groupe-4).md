@@ -1,4 +1,4 @@
-* # Multiserveur (groupe 4)
+# Multiserveur (groupe 4)
 
 ## Cahier des charges 
 
@@ -21,4 +21,6 @@ Le **serveur de fichier** sera utilisé lorsque deux utilisateurs voudront s'éc
 <br/>Il ne sera pas possible d'envoyer de fichier exécutable afin d'éviter de propager des fichiers malveillants.
 <br/>Une vérification style "Captcha" sera utilisé avant l'envoi de chaque fichier afin d’empêcher qu'un utilisateur malveillant puisse utiliser un BOT et saturer les serveurs.
 
+
+![](https://image.noelshack.com/fichiers/2017/09/1488211250-capture.png)*
 
