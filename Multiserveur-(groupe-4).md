@@ -22,5 +22,5 @@ Le **serveur de fichier** sera utilisé lorsque deux utilisateurs voudront s'éc
 <br/>Une vérification style "Captcha" sera utilisé avant l'envoi de chaque fichier afin d’empêcher qu'un utilisateur malveillant puisse utiliser un BOT et saturer les serveurs.
 
 
-![](https://image.noelshack.com/fichiers/2017/09/1488211250-capture.png)*
+![](https://image.noelshack.com/fichiers/2017/09/1488211250-capture.png)
 
