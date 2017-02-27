@@ -1,35 +1,35 @@
 # Buddy-List
 
 Coté serveur:
-class Channel {
-String name;
-private List<ConnectionToClient> clients;
+> class Channel {
+> String name;
+> private List<ConnectionToClient> clients;
 
-public Channel(String name) {
-this.name = name;
-}
+> public Channel(String name) {
+> this.name = name;
+> }
 
-public String getName() {
-return name;
-}
+> public String getName() {
+> return name;
+> }
 
-public void addClient(ConnectionToClient client) {
-if (!clients.contains(client) {
-clients.add(client);
-}
-}
+> public void addClient(ConnectionToClient client) {
+> if (!clients.contains(client) {
+> clients.add(client);
+> }
+> }
 
-public void removeClient(ConnectionToClient client) {
-if (clients.contains(client) {
-clients.remove(client);
-}
-}
+> public void removeClient(ConnectionToClient client) {
+> if (clients.contains(client) {
+> clients.remove(client);
+> }
+> }
 
-public void sendAll(Object msg) {
-for_each(client : clients) {
-client.send(msg);
-}
-}
+> public void sendAll(Object msg) {
+> for_each(client : clients) {
+> client.send(msg);
+> }
+> }
 
 Ajouter dans AbstractClient:
 > List<Channel> channels = new ArrayList<Channel>();
