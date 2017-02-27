@@ -1,3 +1,5 @@
+**IMPORTANT : Arretez de créer des branches sans faire de git pull avant svp, et quand vous avez fini votre dev, il faut merge le bordel et tout ramener sur la branche master, sinon on va avoir 36 branches à des états différents... et 0 chance que ça fonctionne.**
+
 Welcome to the m2giMetzCL wiki!
 
 Salut à tous, j'ai créé une branche "florian" où le projet est converti en projet Maven.
