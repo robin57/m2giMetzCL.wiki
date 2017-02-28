@@ -13,8 +13,8 @@ Oui les questions à choix multiples sont possible.
 Non ce n'est pas prévu, car un panels trop large de réponses peuvent être utilisées 
 Décision: Utilisé uniquement des questions à choix multiples. 
 
-### Problème 4: L'interface entre un sondage et un vote est'elle différente ?  
-Oui elle est identique, juste le traitement des réponses diffère.
+### Problème 4: L'interface entre un sondage et un vote est-elle différente ?  
+Non, elle est identique, juste le traitement des réponses diffère.
 
 ### Problème 5: Comment est traité l'affichage des votes et sondages ? 
 * option 1 :  Utilisation de pop-up signalant le vote/sondage 
@@ -23,5 +23,5 @@ Oui elle est identique, juste le traitement des réponses diffère.
 
 Décision: Choix de l'option 3.
 
-### Problème 6: Le système de vote est'il fiable ?
-Oui nous utilisons un algorithme mondialement reconnu, le système de hare.  
+### Problème 6: Le système de vote est-il fiable ?
+Oui nous utilisons un algorithme mondialement reconnu, basé sur le système de hare.  
