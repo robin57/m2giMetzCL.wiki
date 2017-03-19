@@ -41,7 +41,7 @@ Groupe 4 :
 -multiserveur : implémentation + dropbox(authentification/transfert)
 -envoie de fichiers : création de fonctions utiles
 -multilingue : fichier a exploiter selon le choix de l'utilisateur
--pour la prochaine fois : diagramme UML
+
 
 
 
