@@ -25,3 +25,5 @@ Décision: Choix de l'option 3.
 
 ### Problème 6: Le système de vote est-il fiable ?
 Oui nous utilisons un algorithme mondialement reconnu, basé sur le système de hare.  
+
+![Daigramme de classe](https://drive.google.com/open?id=0B3CFDgBcX2r5Z3NIS3kxV1gxS0E)
